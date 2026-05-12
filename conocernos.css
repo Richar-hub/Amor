@@ -1,0 +1,56 @@
+@media (max-width:600px ) {
+
+    .body{
+    background-color:#FFF7F5;
+}
+.tema{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    color: #4A3B40;
+}
+.preguntas{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: #4A3B40;
+       align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 45px;
+    background-color: #fac9d1;
+    border-radius: 20px;
+    width: 350px;
+    border: 5px dashed #d97787;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 18px;
+    padding: 20px;
+}
+.pregunta2{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    color: black;
+       align-items: center;
+    display: flex;
+    justify-content: center;
+    background-color: #FFE3E1;
+    border:3px dotted #4A3B40;
+    border-radius: 5px;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 18px;
+    padding: 20px;
+    margin: 25px;
+}
+.formulario{
+     display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 25ppx;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+}

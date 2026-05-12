@@ -1,0 +1,29 @@
+@media (max-width:600px ) {
+.body{
+    background-color: #FFF7F5; 
+}
+.menu{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+.boton{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 45px;
+    background-color: #FFE3E1;
+    border-radius: 20px;
+    padding: 20px;
+    height: 120px;
+    text-decoration: none;
+        text-decoration: none;
+    color: #4A3B40;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 18px;
+}
+.a,.b,.c,.d,.e,.f{
+    padding: 20px;
+}
+}
